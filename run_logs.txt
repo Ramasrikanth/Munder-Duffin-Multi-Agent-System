@@ -1,0 +1,899 @@
+project student$ python project_starter.py 
+Initializing Database...
+/workspace/agentic-ai-c4-exercises-demos/project/project_starter.py:1161: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  quote_requests_sample["request_date"] = pd.to_datetime(
+
+=== Request 1 ===
+Context: office manager organizing ceremony
+Request Date: 2025-04-01
+Cash Balance: $45059.70
+Inventory Value: $4940.30
+--- Orchestration Agent classified request as: ORDER
+FUNC (get_supplier_delivery_date): Calculating for qty 200 from date string '2025-04-01'
+FUNC (get_supplier_delivery_date): Calculating for qty 100 from date string '2025-04-01'
+FUNC (get_supplier_delivery_date): Calculating for qty 100 from date string '2025-04-01'
+FUNC (get_supplier_delivery_date): Calculating for qty 200 from date string '2025-04-01'
+FUNC (get_supplier_delivery_date): Calculating for qty 100 from date string '2025-04-01'
+FUNC (get_supplier_delivery_date): Calculating for qty 100 from date string '2025-04-01'
+Response: ### 1. Friendly Response Text
+
+Thank you for your order! We are pleased to confirm that your requested paper supplies, including 200 sheets of A4 glossy paper, 100 sheets of heavy cardstock (white), and 100 sheets of colored paper (assorted colors), will be delivered by April 5, 2025. Please find your detailed invoice attached below. We appreciate your business!
+
+### 2. Formatted Invoice (as plain text)
+
+```
+------------------------------------------------------------
+                      Munder Difflin Paper Supply Co.
+------------------------------------------------------------
+Invoice No: INV-2025-001
+Date: 2025-04-01
+
+Bill To:
+Name: <placeholder>
+Address: <placeholder>
+Email: <placeholder>
+
+Items:
+Qty   Description                  Unit Price   Line Total
+------------------------------------------------------------
+200   A4 Glossy Paper              $0.20        $40.00
+100   Heavy Cardstock (White)      $0.15        $15.00
+100   Colored Paper (Assorted)     $0.10        $10.00
+
+------------------------------------------------------------
+Subtotal:                                      $65.00
+Discount (Volume Discount on Cardstock & Colored Paper): -$0.00
+Total Amount Due:                              $65.00
+
+Expected Delivery Date: April 5, 2025
+
+------------------------------------------------------------
+Thank you for your business!
+------------------------------------------------------------
+```
+
+Please let us know if you have any questions or need further assistance.
+Updated Cash: $45099.70
+Updated Inventory: $5005.30
+
+=== Request 2 ===
+Context: hotel manager organizing parade
+Request Date: 2025-04-03
+Cash Balance: $45099.70
+Inventory Value: $5005.30
+--- Orchestration Agent classified request as: ORDER
+FUNC (get_supplier_delivery_date): Calculating for qty 200 from date string '2025-04-03'
+FUNC (get_supplier_delivery_date): Calculating for qty 200 from date string '2025-04-03'
+Response: ### 1. Friendly Response Text
+
+Thank you for your order! We are pleased to confirm the purchase of 500 sheets of colorful poster paper, 300 rolls of streamers, and 200 balloons for your upcoming parade. The poster paper and streamers will be delivered immediately, while the balloons are expected to be available by April 7, 2025, ensuring delivery by your requested date of April 15, 2025. Please find your invoice attached below.
+
+### 2. Formatted Invoice
+
+```
+------------------------------------------------------------
+                       Munder Difflin Paper Supply Co.
+------------------------------------------------------------
+
+Invoice No: INV-2025-001
+Date: 2025-04-03
+
+Bill To:
+Name: <placeholder>
+Address: <placeholder>
+Email: <placeholder>
+
+Items:
+Qty   Description                 Unit Price   Line Total
+------------------------------------------------------------
+500   Colorful Poster Paper       $1.00        $500.00
+      Discount (5%)                            -$25.00
+      Total after discount                     $475.00
+
+300   Streamers                   $0.50        $150.00
+      Discount (3%)                            -$4.50
+      Total after discount                     $145.50
+
+200   Balloons                    $0.20        $40.00
+------------------------------------------------------------
+Subtotal:                                      $685.00
+Total Amount Due:                              $660.50
+
+Expected Delivery Date: April 15, 2025
+
+Thank you for your business!
+------------------------------------------------------------
+```
+
+If you have any questions or need further assistance, please do not hesitate to contact us. We appreciate your business and look forward to serving you again in the future.
+Updated Cash: $45720.20
+Updated Inventory: $5005.30
+
+=== Request 3 ===
+Context: school board resouorce manager organizing conference
+Request Date: 2025-04-04
+Cash Balance: $45720.20
+Inventory Value: $5005.30
+--- Orchestration Agent classified request as: ORDER
+FUNC (get_supplier_delivery_date): Calculating for qty 10000 from date string '2025-04-04'
+FUNC (get_supplier_delivery_date): Calculating for qty 5000 from date string '2025-04-04'
+FUNC (get_supplier_delivery_date): Calculating for qty 500 from date string '2025-04-04'
+FUNC (get_supplier_delivery_date): Calculating for qty 10000 from date string '2025-04-04'
+FUNC (get_supplier_delivery_date): Calculating for qty 5000 from date string '2025-04-04'
+FUNC (get_supplier_delivery_date): Calculating for qty 500 from date string '2025-04-04'
+Response: ### 1. Friendly Response Text
+
+Thank you for your order with Munder Difflin! We are pleased to confirm that your order for 10,000 sheets of A4 paper, 5,000 sheets of A3 paper, and 500 reams of printer paper has been successfully processed. The delivery is scheduled as follows: Printer paper on April 8, 2025, and both A4 and A3 paper on April 11, 2025. Please find your detailed invoice attached below.
+
+### 2. Formatted Invoice (as plain text)
+
+```
+------------------------------------------------------------
+                       Munder Difflin
+                     Paper Supply Company
+------------------------------------------------------------
+Invoice No: INV-2025-001
+Date: 2025-04-04
+
+Bill To:
+Name: <placeholder>
+Address: <placeholder>
+Email: <placeholder>
+
+Items:
+Qty     Description           Unit Price     Line Total
+------------------------------------------------------------
+10,000  A4 Paper (sheets)     $0.05          $500.00
+ 5,000  A3 Paper (sheets)     $0.07          $350.00
+   500  Printer Paper (reams) $3.00          $1,500.00
+
+Subtotal:                                     $2,350.00
+Discount:                                     $0.00
+Total Amount Due:                             $2,350.00
+
+Expected Delivery Dates:
+- Printer Paper: April 8, 2025
+- A4 Paper: April 11, 2025
+- A3 Paper: April 11, 2025
+
+Thank you for your business!
+We appreciate your trust in Munder Difflin.
+------------------------------------------------------------
+```
+
+If you have any questions or need further assistance, please do not hesitate to contact us.
+Updated Cash: $47270.20
+Updated Inventory: $5005.30
+
+=== Request 4 ===
+Context: non-profit director organizing reception
+Request Date: 2025-04-05
+Cash Balance: $47270.20
+Inventory Value: $5005.30
+--- Orchestration Agent classified request as: ORDER
+FUNC (get_supplier_delivery_date): Calculating for qty 500 from date string '2025-04-05'
+FUNC (get_supplier_delivery_date): Calculating for qty 250 from date string '2025-04-05'
+Order cannot be processed: The items have been reordered. Expected delivery date for both items is April 9, 2025.
+Response: The items have been reordered. Expected delivery date for both items is April 9, 2025.
+Updated Cash: $47270.20
+Updated Inventory: $5092.80
+
+=== Request 5 ===
+Context: school teacher organizing party
+Request Date: 2025-04-05
+Cash Balance: $47270.20
+Inventory Value: $5092.80
+--- Orchestration Agent classified request as: ORDER
+FUNC (get_supplier_delivery_date): Calculating for qty 500 from date string '2025-04-05'
+FUNC (get_supplier_delivery_date): Calculating for qty 300 from date string '2025-04-05'
+FUNC (get_supplier_delivery_date): Calculating for qty 200 from date string '2025-04-05'
+FUNC (get_supplier_delivery_date): Calculating for qty 1000 from date string '2025-04-05'
+Response: ### 1. Friendly Response Text
+
+Thank you for your order! We are delighted to confirm that your order for 500 sheets of 8.5"x11" colored paper, 300 sheets of cardstock in various colors, and 200 rolls of decorative washi tape has been successfully processed. Your items are scheduled for delivery by April 9, 2025, ensuring they arrive well before your party on April 15, 2025. 
+
+Please find your detailed invoice attached below. We appreciate your business and look forward to serving you again!
+
+### 2. Formatted Invoice (as plain text)
+
+```
+------------------------------------------------------------
+                       Munder Difflin Paper Supply
+------------------------------------------------------------
+Invoice No: INV-2025-001
+Date: 2025-04-05
+
+Bill To:
+Name: <placeholder>
+Address: <placeholder>
+Email: <placeholder>
+
+------------------------------------------------------------
+Items:
+Qty   Description                     Unit Price   Line Total
+------------------------------------------------------------
+500   8.5"x11" Colored Paper          $0.10        $50.00
+300   Cardstock (Various Colors)      $0.15        $45.00
+200   Decorative Washi Tape           $0.50        $100.00
+
+------------------------------------------------------------
+Subtotal:                                          $195.00
+Discount:                                           $0.00
+Total Amount Due:                                  $195.00
+
+Expected Delivery Date: 2025-04-09
+
+------------------------------------------------------------
+Thank you for your business!
+We hope you enjoy your party supplies!
+------------------------------------------------------------
+```
+
+Please let us know if you have any questions or require further assistance.
+Updated Cash: $47465.20
+Updated Inventory: $5187.80
+
+=== Request 6 ===
+Context: school teacher organizing assembly
+Request Date: 2025-04-06
+Cash Balance: $47465.20
+Inventory Value: $5187.80
+--- Orchestration Agent classified request as: ORDER
+FUNC (get_supplier_delivery_date): Calculating for qty 300 from date string '2025-04-06'
+FUNC (get_supplier_delivery_date): Calculating for qty 200 from date string '2025-04-06'
+FUNC (get_supplier_delivery_date): Calculating for qty 300 from date string '2025-04-06'
+FUNC (get_supplier_delivery_date): Calculating for qty 200 from date string '2025-04-06'
+Response: ### 1. Friendly Response Text
+
+Thank you for your order with Munder Difflin! We are pleased to confirm your purchase of 500 sheets of colorful construction paper, 300 sheets of white printer paper, and 200 sheets of cardstock in various colors. Your order will be delivered by April 10, 2025, ensuring it arrives in time for your assembly on April 15, 2025. Please find your invoice attached below.
+
+### 2. Formatted Invoice (as plain text)
+
+```
+------------------------------------------------------------
+                        Munder Difflin
+                       Paper Supply Co.
+------------------------------------------------------------
+Invoice No: INV-2025-001
+Date: 2025-04-06
+
+Bill To:
+Name: <placeholder>
+Address: <placeholder>
+Email: <placeholder>
+
+Items:
+Qty   Description                      Unit Price   Line Total
+------------------------------------------------------------
+500   Colorful Construction Paper      $0.10        $50.00
+300   White Printer Paper              $0.05        $15.00
+200   Cardstock (Various Colors)       $0.15        $30.00
+
+Subtotal:                                           $95.00
+Discount (Volume Discount):                         -$0.00
+Total Amount Due:                                   $95.00
+
+Expected Delivery Date: 2025-04-10
+
+------------------------------------------------------------
+Thank you for your business!
+We appreciate your trust in Munder Difflin.
+------------------------------------------------------------
+```
+
+Please let us know if you have any questions or need further assistance. We look forward to serving you again!
+Updated Cash: $47515.20
+Updated Inventory: $5217.80
+
+=== Request 7 ===
+Context: business owner organizing exhibition
+Request Date: 2025-04-07
+Cash Balance: $47515.20
+Inventory Value: $5217.80
+--- Orchestration Agent classified request as: ORDER
+FUNC (get_supplier_delivery_date): Calculating for qty 500 from date string '2025-04-07'
+FUNC (get_supplier_delivery_date): Calculating for qty 1000 from date string '2025-04-07'
+FUNC (get_supplier_delivery_date): Calculating for qty 300 from date string '2025-04-07'
+FUNC (get_supplier_delivery_date): Calculating for qty 200 from date string '2025-04-07'
+FUNC (get_supplier_delivery_date): Calculating for qty 2000 from date string '2025-04-07'
+Response: ### 1. Friendly Response Text
+
+Thank you for your order! We are pleased to confirm the following items for your upcoming exhibition:
+
+- 500 sheets of glossy A4 paper
+- 1000 sheets of matte A3 paper
+- 300 poster boards (24" x 36")
+- 200 sheets of heavyweight cardstock
+
+Your order is scheduled for delivery by April 14, 2025, ensuring you have everything you need well before your exhibition on April 15, 2025. 
+
+Please find your detailed invoice attached below. We appreciate your business and look forward to serving you again!
+
+### 2. Formatted Invoice
+
+```
+--------------------------------------------------
+                    Munder Difflin
+                  Paper Supply Company
+--------------------------------------------------
+
+Invoice No: INV-2025-045
+Date: 2025-04-07
+
+Bill To:
+Name: <placeholder>
+Address: <placeholder>
+Email: <placeholder>
+
+Items:
+Qty   Description                   Unit Price   Line Total
+-----------------------------------------------------------
+500   Glossy A4 Paper               $0.20        $100.00
+1000  Matte A3 Paper                $0.07        $70.00
+300   Poster Boards (24" x 36")     $1.00        $300.00
+200   Heavyweight Cardstock         $0.15        $30.00
+
+-----------------------------------------------------------
+Subtotal:                                        $500.00
+Discount (Volume on A3 Paper):                   -$0.00
+Total Amount Due:                                $500.00
+
+Expected Delivery Date: 2025-04-14
+
+--------------------------------------------------
+Thank you for your business!
+--------------------------------------------------
+```
+
+Please let us know if you have any questions or need further assistance.
+Updated Cash: $48055.20
+Updated Inventory: $5647.80
+
+=== Request 8 ===
+Context: school board resouorce manager organizing ceremony
+Request Date: 2025-04-07
+Cash Balance: $48055.20
+Inventory Value: $5647.80
+--- Orchestration Agent classified request as: ORDER
+FUNC (get_supplier_delivery_date): Calculating for qty 500 from date string '2025-04-07'
+FUNC (get_supplier_delivery_date): Calculating for qty 1000 from date string '2025-04-07'
+FUNC (get_supplier_delivery_date): Calculating for qty 2000 from date string '2025-04-07'
+FUNC (get_supplier_delivery_date): Calculating for qty 3000 from date string '2025-04-07'
+FUNC (get_supplier_delivery_date): Calculating for qty 500 from date string '2025-04-07'
+FUNC (get_supplier_delivery_date): Calculating for qty 1000 from date string '2025-04-07'
+FUNC (get_supplier_delivery_date): Calculating for qty 2000 from date string '2025-04-07'
+FUNC (get_supplier_delivery_date): Calculating for qty 3000 from date string '2025-04-07'
+Response: ### 1. Friendly Response Text
+
+Thank you for your order of paper supplies for the upcoming ceremony. We are pleased to confirm that your order has been successfully processed and will be delivered by April 15, 2025, as requested. Please find the detailed invoice attached below. If you have any further questions or need assistance, feel free to reach out.
+
+### 2. Formatted Invoice (as plain text)
+
+```
+------------------------------------------------------------
+                          Munder Difflin Paper Supply Co.
+------------------------------------------------------------
+Invoice No: INV-2025-001
+Date: 2025-04-07
+
+Bill To:
+Name: <placeholder>
+Address: <placeholder>
+Email: <placeholder>
+
+Items:
+Qty   Description                Unit Price   Line Total
+------------------------------------------------------------
+500   A4 Glossy Paper            $0.20        $100.00
+1000  A4 Matte Paper             $0.20        $200.00
+2000  A5 Colored Paper           $0.10        $200.00
+3000  A4 Recycled Paper          $0.05        $150.00
+
+------------------------------------------------------------
+Subtotal:                                     $650.00
+Discount (Volume Discount):                   -$65.00
+------------------------------------------------------------
+Total Amount Due:                             $585.00
+
+Expected Delivery Date: April 15, 2025
+
+------------------------------------------------------------
+Thank you for your business!
+------------------------------------------------------------
+```
+
+Please let us know if there is any additional information we can provide. We appreciate your trust in Munder Difflin for your paper supply needs.
+Updated Cash: $48705.20
+Updated Inventory: $5947.80
+
+=== Request 9 ===
+Context: city hall clerk organizing reception
+Request Date: 2025-04-07
+Cash Balance: $48705.20
+Inventory Value: $5947.80
+--- Orchestration Agent classified request as: ORDER
+FUNC (get_supplier_delivery_date): Calculating for qty 200 from date string '2025-04-07'
+FUNC (get_supplier_delivery_date): Calculating for qty 200 from date string '2025-04-07'
+FUNC (get_supplier_delivery_date): Calculating for qty 100 from date string '2025-04-07'
+FUNC (get_supplier_delivery_date): Calculating for qty 50 from date string '2025-04-07'
+Response: ### 1. Friendly Response Text
+
+Thank you for your order of paper supplies for the reception. We have processed your order for:
+
+- 200 sheets of A4 white printer paper
+- 100 sheets of A3 glossy paper
+- 50 packets of 100% recycled kraft paper envelopes
+
+The items will be delivered as follows:
+- A3 Glossy Paper and Kraft Paper Envelopes: April 8, 2025
+- A4 White Printer Paper: April 11, 2025
+
+Please find the detailed invoice attached below. We appreciate your business and look forward to serving you again.
+
+### 2. Formatted Invoice (as plain text)
+
+```
+Invoice No: INV-2025-045
+Date: 2025-04-07
+
+Bill To:
+Name: <placeholder>
+Address: <placeholder>
+Email: <placeholder>
+
+Items:
+Qty  Description                          Unit Price  Line Total
+----------------------------------------------------------------
+200  A4 White Printer Paper               $0.05       $10.00
+100  A3 Glossy Paper                      $0.20       $20.00
+50   100% Recycled Kraft Paper Envelopes  $0.10       $5.00
+
+Subtotal:                                $35.00
+Discount (Volume Discount):              -$3.50
+Total Amount Due:                        $31.50
+
+Expected Delivery Dates:
+- A3 Glossy Paper and Kraft Paper Envelopes: April 8, 2025
+- A4 White Printer Paper: April 11, 2025
+
+Thank you for your business!
+```
+Updated Cash: $48635.20
+Updated Inventory: $5947.80
+
+=== Request 13 ===
+Context: school principal organizing gathering
+Request Date: 2025-04-08
+Cash Balance: $48635.20
+Inventory Value: $5947.80
+--- Orchestration Agent classified request as: ORDER
+FUNC (get_supplier_delivery_date): Calculating for qty 500 from date string '2025-04-08'
+FUNC (get_supplier_delivery_date): Calculating for qty 200 from date string '2025-04-08'
+Order cannot be processed: The items have been reordered. The A4 printing paper and cardstock will be available on April 12, 2025. The order will not be fulfilled immediately.
+Response: The items have been reordered. The A4 printing paper and cardstock will be available on April 12, 2025. The order will not be fulfilled immediately.
+Updated Cash: $48635.20
+Updated Inventory: $6002.80
+
+=== Request 12 ===
+Context: city hall clerk organizing party
+Request Date: 2025-04-08
+Cash Balance: $48635.20
+Inventory Value: $6002.80
+--- Orchestration Agent classified request as: ORDER
+FUNC (get_supplier_delivery_date): Calculating for qty 100 from date string '2025-04-08'
+FUNC (get_supplier_delivery_date): Calculating for qty 100 from date string '2025-04-08'
+Response: ### 1. Friendly Response Text
+
+Thank you for your order! We are pleased to confirm that your order for 200 sheets of colorful cardstock, 500 sheets of standard printer paper, and 100 paper napkins has been successfully processed. Your supplies will be delivered by April 15, 2025, just in time for your upcoming party. Please find your invoice attached below.
+
+### 2. Formatted Invoice (as plain text)
+
+```
+----------------------------------------------------------------------
+                           Munder Difflin Paper Supply Co.
+----------------------------------------------------------------------
+Invoice No: INV-2025-001
+Date: 2025-04-08
+
+Bill To:
+Name: <placeholder>
+Address: <placeholder>
+Email: <placeholder>
+
+----------------------------------------------------------------------
+Items:
+Qty   Description                  Unit Price   Line Total
+----------------------------------------------------------------------
+200   Colorful Cardstock           $0.15        $30.00
+500   Standard Printer Paper       $0.10        $50.00
+100   Paper Napkins                $0.05        $5.00
+
+----------------------------------------------------------------------
+Subtotal:                                      $85.00
+Discount (Volume on Printer Paper):            -$0.00
+Total Amount Due:                              $85.00
+
+Expected Delivery Date: April 15, 2025
+
+----------------------------------------------------------------------
+Thank you for your business!
+We appreciate your trust in Munder Difflin.
+----------------------------------------------------------------------
+
+```
+Updated Cash: $48670.20
+Updated Inventory: $6002.80
+
+=== Request 10 ===
+Context: business owner organizing show
+Request Date: 2025-04-08
+Cash Balance: $48670.20
+Inventory Value: $6002.80
+--- Orchestration Agent classified request as: ORDER
+FUNC (get_supplier_delivery_date): Calculating for qty 500 from date string '2025-04-08'
+FUNC (get_supplier_delivery_date): Calculating for qty 300 from date string '2025-04-08'
+FUNC (get_supplier_delivery_date): Calculating for qty 500 from date string '2025-04-08'
+FUNC (get_supplier_delivery_date): Calculating for qty 300 from date string '2025-04-08'
+Response: ### 1. Friendly Response Text
+
+Thank you for your order! We are pleased to confirm your purchase of 500 sheets of high-quality glossy paper and 300 sheets of sturdy cardstock. Your items are scheduled to be delivered by April 12, 2025, ensuring they arrive well before your upcoming show. Please find your invoice attached below. We appreciate your business and look forward to serving you again in the future.
+
+### 2. Formatted Invoice (as plain text)
+
+```
+----------------------------------------------------------------------
+Invoice No: INV-2025-001
+Date: 2025-04-08
+
+Bill To:
+Name: <placeholder>
+Address: <placeholder>
+Email: <placeholder>
+
+Items:
+Qty   Description                     Unit Price   Line Total
+----------------------------------------------------------------------
+500   High-Quality Glossy Paper       $0.20        $100.00
+300   Sturdy Cardstock                $0.15        $45.00
+
+Subtotal:                                           $145.00
+Discount (10%):                                    -$14.50
+Total Amount Due:                                   $130.50
+
+Expected Delivery Date: April 12, 2025
+
+Thank you for your business!
+----------------------------------------------------------------------
+```
+
+Please let us know if there is anything else we can assist you with.
+Updated Cash: $48815.20
+Updated Inventory: $6147.80
+
+=== Request 11 ===
+Context: event manager organizing exhibition
+Request Date: 2025-04-08
+Cash Balance: $48815.20
+Inventory Value: $6147.80
+--- Orchestration Agent classified request as: ORDER
+FUNC (get_supplier_delivery_date): Calculating for qty 500 from date string '2025-04-08'
+FUNC (get_supplier_delivery_date): Calculating for qty 300 from date string '2025-04-08'
+Order cannot be processed: The items have been reordered. The A3 glossy paper and A4 matte paper will be available soon.
+Response: The items have been reordered. The A3 glossy paper and A4 matte paper will be available soon.
+Updated Cash: $48815.20
+Updated Inventory: $6147.80
+
+=== Request 14 ===
+Context: city hall clerk organizing performance
+Request Date: 2025-04-09
+Cash Balance: $48815.20
+Inventory Value: $6147.80
+--- Orchestration Agent classified request as: ORDER
+FUNC (get_supplier_delivery_date): Calculating for qty 5000 from date string '2025-04-09'
+FUNC (get_supplier_delivery_date): Calculating for qty 500 from date string '2025-04-09'
+FUNC (get_supplier_delivery_date): Calculating for qty 2000 from date string '2025-04-09'
+FUNC (get_supplier_delivery_date): Calculating for qty 5000 from date string '2025-04-09'
+FUNC (get_supplier_delivery_date): Calculating for qty 2000 from date string '2025-04-09'
+FUNC (get_supplier_delivery_date): Calculating for qty 500 from date string '2025-04-09'
+Response: ### 1. Friendly Response Text
+
+Dear Valued Customer,
+
+Thank you for your order of high-quality paper supplies for your upcoming performance. We are pleased to confirm your order for 5,000 sheets of A4 paper, 2,000 sheets of poster paper, and 500 sheets of cardstock. Please note that the delivery will occur as follows: cardstock on April 13, 2025, and both A4 paper and poster paper on April 16, 2025.
+
+Attached below is the invoice for your reference. We appreciate your business and look forward to serving you again.
+
+Best regards,  
+Munder Difflin Paper Supply Company
+
+---
+
+### 2. Formatted Invoice (as plain text)
+
+```
+Invoice No: INV-2025-001
+Date: 2025-04-09
+
+Bill To:
+Name: <placeholder>
+Address: <placeholder>
+Email: <placeholder>
+
+Items:
+Qty   Description                Unit Price   Line Total
+--------------------------------------------------------
+5000  A4 Paper (80g/m²)          $0.05        $250.00
+2000  Poster Paper (various)     $1.00        $2,000.00
+ 500  Cardstock                  $0.15        $75.00
+
+Subtotal:                        $2,325.00
+Discount (10%):                  -$232.50
+Total Amount Due:                $2,092.50
+
+Expected Delivery Dates:
+- Cardstock: April 13, 2025
+- A4 Paper and Poster Paper: April 16, 2025
+
+Thank you for your business!
+```
+
+Updated Cash: $51140.20
+Updated Inventory: $8397.80
+
+=== Request 15 ===
+Context: event manager organizing demonstration
+Request Date: 2025-04-12
+Cash Balance: $51140.20
+Inventory Value: $8397.80
+--- Orchestration Agent classified request as: ORDER
+FUNC (get_supplier_delivery_date): Calculating for qty 10000 from date string '2025-04-12'
+FUNC (get_supplier_delivery_date): Calculating for qty 5000 from date string '2025-04-12'
+FUNC (get_supplier_delivery_date): Calculating for qty 500 from date string '2025-04-12'
+FUNC (get_supplier_delivery_date): Calculating for qty 10000 from date string '2025-04-12'
+FUNC (get_supplier_delivery_date): Calculating for qty 5000 from date string '2025-04-12'
+FUNC (get_supplier_delivery_date): Calculating for qty 500 from date string '2025-04-12'
+Response: ### 1. Friendly Response Text
+
+Thank you for your order of high-quality paper supplies for your upcoming demonstration. We are pleased to confirm your order, which includes 10,000 sheets of A4 white paper, 5,000 sheets of A3 colored paper, and 500 reams of cardboard for signage. Your order is scheduled for delivery on April 16, 2025. Please find your detailed invoice attached below.
+
+### 2. Formatted Invoice
+
+```
+------------------------------------------------------------
+                      Munder Difflin Paper Supply Co.
+------------------------------------------------------------
+Invoice No: INV-2025-001
+Date: 2025-04-12
+
+Bill To:
+Name: <placeholder>
+Address: <placeholder>
+Email: <placeholder>
+
+Items:
+Qty     Description                       Unit Price   Line Total
+----------------------------------------------------------------
+10,000  A4 White Paper (80g/m²)           $0.05        $500.00
+5,000   A3 Colored Paper (Assorted)       $0.10        $500.00
+500     Cardboard for Signage             $0.15        $75.00
+
+Subtotal:                                 $1,075.00
+Discount (Volume on A4 Paper):            -$50.00
+Total Amount Due:                         $1,025.00
+
+Expected Delivery Date: April 16, 2025
+
+------------------------------------------------------------
+Thank you for your business!
+------------------------------------------------------------
+```
+
+Please let us know if you have any further questions or need assistance. We appreciate your business and look forward to serving you again in the future.
+Updated Cash: $52215.20
+Updated Inventory: $9472.80
+
+=== Request 16 ===
+Context: school teacher organizing assembly
+Request Date: 2025-04-13
+Cash Balance: $52215.20
+Inventory Value: $9472.80
+--- Orchestration Agent classified request as: ORDER
+FUNC (get_supplier_delivery_date): Calculating for qty 100 from date string '2025-04-13'
+FUNC (get_supplier_delivery_date): Calculating for qty 100 from date string '2025-04-13'
+Response: ### 1. Friendly Response Text
+
+Thank you for your order! We are pleased to confirm that your order for 500 sheets of A4 printer paper, 200 sheets of colorful construction paper, and 100 sheets of poster board has been processed. The A4 printer paper and construction paper are available for immediate delivery, and the poster board will be delivered by April 14, 2025, ensuring everything is ready for your assembly event on April 15, 2025. Please find your invoice attached below.
+
+### 2. Formatted Invoice (as plain text)
+
+```
+------------------------------------------------------------
+                      Munder Difflin Paper Supply Co.
+------------------------------------------------------------
+Invoice No: INV-2025-001
+Date: 2025-04-13
+
+Bill To:
+Name: <placeholder>
+Address: <placeholder>
+Email: <placeholder>
+
+------------------------------------------------------------
+Items:
+Qty   Description                     Unit Price   Line Total
+------------------------------------------------------------
+500   A4 Printer Paper                $0.05        $25.00
+200   Colorful Construction Paper     $0.10        $20.00
+100   Poster Board                    $1.00        $100.00
+
+------------------------------------------------------------
+Subtotal:                                          $145.00
+Discount:                                          $0.00
+Total Amount Due:                                  $145.00
+
+------------------------------------------------------------
+Expected Delivery Date: April 14, 2025
+
+Thank you for your business!
+------------------------------------------------------------
+```
+
+Please feel free to reach out if you have any questions or need further assistance. We look forward to serving you again soon!
+Updated Cash: $52360.20
+Updated Inventory: $9472.80
+
+=== Request 17 ===
+Context: restaurant manager organizing reception
+Request Date: 2025-04-14
+Cash Balance: $52360.20
+Inventory Value: $9472.80
+--- Orchestration Agent classified request as: ORDER
+FUNC (get_supplier_delivery_date): Calculating for qty 1000 from date string '2025-04-14'
+FUNC (get_supplier_delivery_date): Calculating for qty 500 from date string '2025-04-14'
+FUNC (get_supplier_delivery_date): Calculating for qty 2000 from date string '2025-04-14'
+FUNC (get_supplier_delivery_date): Calculating for qty 1000 from date string '2025-04-14'
+FUNC (get_supplier_delivery_date): Calculating for qty 500 from date string '2025-04-14'
+FUNC (get_supplier_delivery_date): Calculating for qty 1000 from date string '2025-04-14'
+FUNC (get_supplier_delivery_date): Calculating for qty 500 from date string '2025-04-14'
+FUNC (get_supplier_delivery_date): Calculating for qty 2000 from date string '2025-04-14'
+FUNC (get_supplier_delivery_date): Calculating for qty 500 from date string '2025-04-14'
+FUNC (get_supplier_delivery_date): Calculating for qty 1000 from date string '2025-04-14'
+Response: ### 1. Friendly Response Text
+
+Thank you for your order! We are pleased to confirm the purchase of your paper supplies for the upcoming reception. Your order includes A4 white printer paper, A3 colored paper, table napkins, biodegradable paper cups, and biodegradable paper plates. 
+
+Please note that due to stock availability, the delivery will be staggered. Most items will arrive by April 18, 2025, and the table napkins will be delivered by April 21, 2025. 
+
+An invoice is attached below. We appreciate your business and look forward to serving you!
+
+### 2. Formatted Invoice (as plain text)
+
+```
+------------------------------------------------------------
+Invoice No: INV-2025-001
+Date of Issue: 2025-04-14
+
+Bill To:
+Name: <placeholder>
+Address: <placeholder>
+Email: <placeholder>
+
+Items:
+Qty   Description                        Unit Price   Line Total
+----------------------------------------------------------------
+1000  A4 White Printer Paper             $0.05        $50.00
+500   A3 Colored Paper                   $0.10        $50.00
+2000  Table Napkins                      $0.05        $100.00
+1000  Paper Cups (biodegradable)         $0.10        $100.00
+500   Paper Plates (biodegradable)       $0.10        $50.00
+
+Subtotal:                                             $350.00
+Volume Discount (5%):                                 -$17.50
+------------------------------------------------------------
+Total Amount Due:                                     $332.50
+
+Expected Delivery Dates:
+- A4 White Printer Paper and A3 Colored Paper: April 18, 2025
+- Table Napkins: April 21, 2025
+- Paper Cups and Paper Plates: April 18, 2025
+
+Thank you for your business!
+------------------------------------------------------------
+```
+
+Updated Cash: $52710.20
+Updated Inventory: $9472.80
+
+=== Request 18 ===
+Context: office manager organizing ceremony
+Request Date: 2025-04-14
+Cash Balance: $52710.20
+Inventory Value: $9472.80
+--- Orchestration Agent classified request as: ORDER
+FUNC (get_supplier_delivery_date): Calculating for qty 500 from date string '2025-04-14'
+FUNC (get_supplier_delivery_date): Calculating for qty 1000 from date string '2025-04-14'
+FUNC (get_supplier_delivery_date): Calculating for qty 200 from date string '2025-04-14'
+Order cannot be processed: The requested paper supplies have been reordered. The estimated delivery date is April 18, 2025.
+Response: The requested paper supplies have been reordered. The estimated delivery date is April 18, 2025.
+Updated Cash: $52710.20
+Updated Inventory: $9567.80
+
+=== Request 19 ===
+Context: city hall clerk organizing exhibition
+Request Date: 2025-04-15
+Cash Balance: $52710.20
+Inventory Value: $9567.80
+--- Orchestration Agent classified request as: ORDER
+FUNC (get_supplier_delivery_date): Calculating for qty 2000 from date string '2025-04-15'
+FUNC (get_supplier_delivery_date): Calculating for qty 1500 from date string '2025-04-15'
+FUNC (get_supplier_delivery_date): Calculating for qty 1000 from date string '2025-04-15'
+Order cannot be processed: The requested paper supplies have been reordered. The estimated delivery dates are as follows: A4 glossy paper by April 22, 2025, A3 matte paper by April 22, 2025, and cardstock by April 19, 2025.
+Response: The requested paper supplies have been reordered. The estimated delivery dates are as follows: A4 glossy paper by April 22, 2025, A3 matte paper by April 22, 2025, and cardstock by April 19, 2025.
+Updated Cash: $51510.20
+Updated Inventory: $9567.80
+
+=== Request 20 ===
+Context: restaurant manager organizing concert
+Request Date: 2025-04-17
+Cash Balance: $51510.20
+Inventory Value: $9567.80
+--- Orchestration Agent classified request as: ORDER
+FUNC (get_supplier_delivery_date): Calculating for qty 5000 from date string '2025-04-17'
+FUNC (get_supplier_delivery_date): Calculating for qty 2000 from date string '2025-04-17'
+FUNC (get_supplier_delivery_date): Calculating for qty 10000 from date string '2025-04-17'
+FUNC (get_supplier_delivery_date): Calculating for qty 5000 from date string '2025-04-17'
+FUNC (get_supplier_delivery_date): Calculating for qty 2000 from date string '2025-04-24'
+FUNC (get_supplier_delivery_date): Calculating for qty 10000 from date string '2025-04-24'
+Response: ### 1. Friendly Response Text
+
+Thank you for your order of 5,000 flyers, 2,000 posters, and 10,000 tickets for your upcoming concert promotion. We are pleased to confirm that your items will be delivered ahead of schedule, with the flyers arriving by April 24, 2025, and the posters and tickets by May 1, 2025. An invoice detailing your order is attached below. We appreciate your business and look forward to supporting your concert's promotional efforts!
+
+### 2. Formatted Invoice (as plain text)
+
+```
+------------------------------------------------------------
+                     Munder Difflin Paper Supply Co.
+------------------------------------------------------------
+Invoice No: INV-2025-001
+Date: 2025-04-17
+
+Bill To:
+Name: <placeholder>
+Address: <placeholder>
+Email: <placeholder>
+
+Items:
+Qty     Description          Unit Price   Line Total
+------------------------------------------------------------
+5,000   Flyers               $0.05        $250.00
+2,000   Posters              $1.00        $2,000.00
+        Discount (10%)       -            -$200.00
+10,000  Tickets              $0.05        $500.00
+
+------------------------------------------------------------
+Subtotal:                                 $2,750.00
+Discount on Posters:                      -$200.00
+Total Amount Due:                         $2,550.00
+
+Expected Delivery Dates:
+- Flyers: April 24, 2025
+- Posters & Tickets: May 1, 2025
+
+------------------------------------------------------------
+Thank you for your business!
+------------------------------------------------------------
+```
+
+Updated Cash: $54060.20
+Updated Inventory: $9567.80
+
+===== FINAL FINANCIAL REPORT =====
+Final Cash: $54060.20
+Final Inventory: $9567.80
+
+===== Agent Usage Summary =====
+Inventory Agent: 20 times
+Quoting Agent: 15 times
+Sales Agent: 15 times
+Invoice Agent: 15 times
+project student$ 
